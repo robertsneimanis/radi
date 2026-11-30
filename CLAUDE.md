@@ -52,3 +52,4 @@ Trilingual (LV/EN/SV) content lives in `src/i18n.js` — one key per copy string
 
 - Keep dependencies minimal (React + Vite only). Plain CSS, no CSS framework.
 - Fonts (`Anton` for display headings, `Inter` for body) are self-hosted in `public/fonts/` (latin + latin-ext woff2) and declared with `@font-face` at the top of `src/styles.css` — no third-party requests, so no GDPR consent is needed. Do not reintroduce Google Fonts links.
+- The footer shows a privacy notice (`privacy` key in `src/i18n.js`) stating the site uses no cookies or tracking and is hosted on GitHub Pages. No cookie banner is needed because the only browser storage is the language choice in `localStorage`, which is exempt as strictly necessary. Adding analytics, third-party embeds (YouTube, Instagram, Maps), or any externally loaded script or font would make that notice false and require a consent banner — update the notice accordingly.
