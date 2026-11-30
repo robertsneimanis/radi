@@ -19,6 +19,7 @@ export const I18N = {
     founderBio:'Žurnāliste un skolotāja. Zviedrijas Žurnālistu asociācijas biedre, Latvijas Avīzes un Latviesi.com korespondente.',
     contactTitle:'Tev ir stāsts?',
     contactNote:'Mēs labprāt Tevi uzklausīsim! Dalies ar atmiņām, pastāsti par savu radošo brīvā laika interesi, iesaki radošus cilvēkus! Sazinies ar mums par sadarbību:',
+    privacy:'Šī vietne neizmanto sīkdatnes un neveic izsekošanu. Valodas izvēle tiek saglabāta tikai Tavā pārlūkprogrammā. Vietni uztur RaDi Latvieši, un to mitina GitHub Pages, kas tehniskās darbības nodrošināšanai apstrādā apmeklētāju IP adreses (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub privātuma paziņojums</a>). Jautājumu gadījumā izmanto kontaktinformāciju šajā lapā.',
     reel:[
       {n:'01', t:'Stokholmas latvieši', ty:'Filma', go:'Skatīties ↗', href:'https://www.youtube.com/watch?v=m3q-g9-DSDE&t=1s'},
       {n:'02', t:'Latvietis sirdī', ty:'Raidījumu cikls', go:'Klausīties ↗', href:'https://www.youtube.com/results?search_query=laiva+latvietis+sird%C4%AB'},
@@ -45,6 +46,7 @@ export const I18N = {
     founderBio:"Journalist and teacher. Member of the Swedish Journalists' Association and correspondent for Latvijas Avīze and Latviesi.com.",
     contactTitle:'Do you have a story?',
     contactNote:'We would love to hear from you! Share memories, tell us about your creative pastime, suggest creative people! Get in touch about a collaboration:',
+    privacy:'This website uses no cookies and no tracking. Your language choice is saved only in your browser. The site is run by RaDi Latvieši and hosted by GitHub Pages, which processes visitors\' IP addresses for technical operation (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub Privacy Statement</a>). For questions, use the contact details on this page.',
     reel:[
       {n:'01', t:'The Stockholm Latvians', ty:'Film', go:'Watch ↗', href:'https://www.youtube.com/watch?v=m3q-g9-DSDE&t=1s'},
       {n:'02', t:'A Latvian at Heart', ty:'Radio series', go:'Listen ↗', href:'https://www.youtube.com/results?search_query=laiva+latvietis+sird%C4%AB'},
@@ -71,6 +73,7 @@ export const I18N = {
     founderBio:'Journalist och lärare. Medlem i Svenska Journalistförbundet och korrespondent för Latvijas Avīze och Latviesi.com.',
     contactTitle:'Har du en berättelse?',
     contactNote:'Vi lyssnar gärna på dig! Dela med dig av minnen, berätta om ditt kreativa fritidsintresse, tipsa om kreativa personer! Hör av dig om ett samarbete:',
+    privacy:'Den här webbplatsen använder inga kakor och ingen spårning. Ditt språkval sparas endast i din webbläsare. Webbplatsen drivs av RaDi Latvieši och hostas av GitHub Pages, som behandlar besökarnas IP-adresser för teknisk drift (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHubs integritetspolicy</a>). Vid frågor, använd kontaktuppgifterna på den här sidan.',
     reel:[
       {n:'01', t:'Stockholmsletterna', ty:'Film', go:'Se ↗', href:'https://www.youtube.com/watch?v=m3q-g9-DSDE&t=1s'},
       {n:'02', t:'En lett i hjärtat', ty:'Programserie', go:'Lyssna ↗', href:'https://www.youtube.com/results?search_query=laiva+latvietis+sird%C4%AB'},

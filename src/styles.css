@@ -126,6 +126,8 @@ img{display:block;max-width:100%;}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:26px clamp(18px,5vw,54px);
   font-size:.74rem;color:var(--dim);border-top:1px solid var(--line);}
 footer a:hover{color:var(--ember);}
+footer .privacy{flex-basis:100%;margin:0 0 6px;max-width:80ch;line-height:1.6;}
+footer .privacy a{text-decoration:underline;text-underline-offset:2px;}
 
 @media(max-width:860px){
   .nav .links a:not(.keep){display:none;}

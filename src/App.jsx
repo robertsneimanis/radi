@@ -50,7 +50,7 @@ export default function App(){
         <p className="reveal" {...html(t.contactNote)} />
         <a className="mail reveal" href="mailto:Radi.latviesi@gmail.com">Radi.latviesi@gmail.com</a>
       </section>
-      <Footer />
+      <Footer t={t} />
     </>
   );
 }
@@ -182,9 +182,10 @@ function Reel({ t }){
   );
 }
 
-function Footer(){
+function Footer({ t }){
   return (
     <footer>
+      <p className="privacy" {...html(t.privacy)} />
       <span>© 2026 RaDi Latvieši</span>
       <span>
         <a href="https://www.facebook.com/radosielatviesi" target="_blank" rel="noreferrer">Facebook</a> ·{' '}
